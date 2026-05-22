@@ -9689,5 +9689,4577 @@
       "D"
     ],
     "CorrectAnswer": "D"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for 'Unformatted Text'?",
+    "Options": [
+      "Ctrl + Shift + V",
+      "Ctrl + Shift + Alt + V",
+      "Ctrl + Alt + Shift + V",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Alt + Shift + V"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key of 'Past Unformatted Text'?",
+    "Options": [
+      "Ctrl + V",
+      "Ctrl + Shift + V",
+      "Ctrl + Shift + Alt + V",
+      "None of these"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + Alt + V"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key of Paste Special?",
+    "Options": [
+      "Ctrl + V",
+      "Ctrl + Shift + V",
+      "Alt + V",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + V"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many sections are found in the table tool bar?",
+    "Options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "CorrectAnswer": "8"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where does the page number appear in the status bar?",
+    "Options": [
+      "left side",
+      "right side",
+      "in the middle",
+      "none of these"
+    ],
+    "CorrectAnswer": "left side"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is not an example of page margin?",
+    "Options": [
+      "Top",
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "CorrectAnswer": "Top"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following times is used to change the font size?",
+    "Options": [
+      "Manubar",
+      "Standard Tool Bar",
+      "formatting bar",
+      "none of these"
+    ],
+    "CorrectAnswer": "formatting bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the extension used in a Word file?",
+    "Options": [
+      "docx",
+      "Xlsx",
+      "odt",
+      "Docx"
+    ],
+    "CorrectAnswer": "docx"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu of Microsoft Word has a window option?",
+    "Options": [
+      "Reference menu",
+      "Home menu",
+      "Format menu",
+      "View menu"
+    ],
+    "CorrectAnswer": "View menu"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Superscript has a shortcut key?",
+    "Options": [
+      "Ctrl + Shift + B",
+      "Ctrl + Shift + P",
+      "Ctrl + P",
+      "Shift + P"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + P"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many scroll bars will appear when zooming the document to 250%?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the LibreOffice Digital Signature option available?",
+    "Options": [
+      "Windows",
+      "view",
+      "file",
+      "Tools"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What are the types of scroll bars?",
+    "Options": [
+      "2",
+      "3",
+      "4",
+      "None"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default page orientation of LibreOffice?",
+    "Options": [
+      "Landscape",
+      "Portrait",
+      "A4",
+      "A3"
+    ],
+    "CorrectAnswer": "Portrait"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the use of signature in LibreOffice?",
+    "Options": [
+      "Integrity",
+      "Authentication",
+      "Non-Repudiation",
+      "All of Above"
+    ],
+    "CorrectAnswer": "All of Above"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the use of Ctrl + G shortcut key in LibreOffice?",
+    "Options": [
+      "Go to page",
+      "Go to heading",
+      "Go to line",
+      "Go to text"
+    ],
+    "CorrectAnswer": "Go to page"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "By what name is the file saved by default in LibreOffice?",
+    "Options": [
+      "Untitled",
+      "Document",
+      "Doc",
+      "None"
+    ],
+    "CorrectAnswer": "Untitled"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Ctrl + F3 shortcut key is used for?",
+    "Options": [
+      "Capitalize each word",
+      "Sentence case",
+      "Cycle case",
+      "Toggle case"
+    ],
+    "CorrectAnswer": "Cycle case"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following shortcut keys can we directly upload a document to Google Drive?",
+    "Options": [
+      "Shift + U",
+      "Ctrl + L",
+      "Ctrl + U",
+      "Shift + L"
+    ],
+    "CorrectAnswer": "Shift + U"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is used for the line above the text?",
+    "Options": [
+      "Upper line",
+      "Underline",
+      "Topline",
+      "Overline"
+    ],
+    "CorrectAnswer": "Overline"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "By using which submenu libreoffice accept the donation?",
+    "Options": [
+      "donate to libreoffice",
+      "transfer to libreoffice",
+      "give to libreoffice",
+      "help to libreoffice"
+    ],
+    "CorrectAnswer": "donate to libreoffice"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many languages does LibreOffice support?",
+    "Options": [
+      "100",
+      "115",
+      "120",
+      "125"
+    ],
+    "CorrectAnswer": "115"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many languages are dedicated in Libreoffice?",
+    "Options": [
+      "70",
+      "75",
+      "80",
+      "40"
+    ],
+    "CorrectAnswer": "40"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following will be used to save a file with a new name?",
+    "Options": [
+      "Ctrl + S",
+      "Save",
+      "Save All",
+      "Ctrl + Shift + S"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + S"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to exit LibreOffice?",
+    "Options": [
+      "Ctrl + Q",
+      "Ctrl + W",
+      "Ctrl + T",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Q"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to close the current window in LibreOffice?",
+    "Options": [
+      "Ctrl + Q",
+      "Ctrl + W",
+      "Ctrl + T",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + W"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In how many steps is a mail merge done?",
+    "Options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "CorrectAnswer": "5"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Macros command in LibreOffice is which of the following?",
+    "Options": [
+      "File",
+      "Edit",
+      "View",
+      "Tools"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for Jump to last edited slide in LibreOffice?",
+    "Options": [
+      "Ctrl + E",
+      "Ctrl + J",
+      "Ctrl + Shift + F5",
+      "Ctrl + Shift + T"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + F5"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the Auto Text command?",
+    "Options": [
+      "file",
+      "Editor",
+      "format",
+      "Tools"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What happens to the Shortcut Show / Hide Navigator in Libreoffice?",
+    "Options": [
+      "Shift + F5",
+      "Ctrl + F6",
+      "F5",
+      "F7"
+    ],
+    "CorrectAnswer": "F5"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to double underline?",
+    "Options": [
+      "Ctrl + L",
+      "Ctrl + D",
+      "Ctrl + Shift + D",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + D"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the common margin in a word document?",
+    "Options": [
+      "0.5",
+      "-1.5",
+      "0",
+      "1"
+    ],
+    "CorrectAnswer": "1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following 'wizard option' is located at?",
+    "Options": [
+      "File",
+      "Edit",
+      "View",
+      "Insert"
+    ],
+    "CorrectAnswer": "File"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for clear formatting in LibreOffice Writer?",
+    "Options": [
+      "Ctrl + B",
+      "Ctrl + Q",
+      "Ctrl + M",
+      "Ctrl + T"
+    ],
+    "CorrectAnswer": "Ctrl + M"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which one of the following options is not in the print dialog box?",
+    "Options": [
+      "save",
+      "copy",
+      "Paper Size",
+      "page number"
+    ],
+    "CorrectAnswer": "save"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following documents appears blurred behind the text?",
+    "Options": [
+      "background",
+      "water mark",
+      "Front land",
+      "image"
+    ],
+    "CorrectAnswer": "water mark"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following functions is used to perform a spelling check?",
+    "Options": [
+      "F1",
+      "F3",
+      "F7",
+      "F8"
+    ],
+    "CorrectAnswer": "F7"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which function key is used to change the name of any file through the keyboard?",
+    "Options": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "CorrectAnswer": "F2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the line given above a text?",
+    "Options": [
+      "Below line",
+      "Over line",
+      "Up line",
+      "Upper line"
+    ],
+    "CorrectAnswer": "Over line"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu is used to change the color of the font?",
+    "Options": [
+      "Edit",
+      "Design",
+      "Insert",
+      "Format"
+    ],
+    "CorrectAnswer": "Format"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "When was the new version of LibreOffice launched?",
+    "Options": [
+      "3 Sep. 2020",
+      "5 Sep. 2020",
+      "10 Jan. 2020",
+      "All of above"
+    ],
+    "CorrectAnswer": "3 Sep. 2020"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the file extension of Base Data in LibreOffice?",
+    "Options": [
+      "odb",
+      "ods",
+      "odf",
+      "None"
+    ],
+    "CorrectAnswer": "odb"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to increase the font size in Office?",
+    "Options": [
+      "Ctrl +]",
+      "Ctrl + [",
+      "Ctrl + <",
+      "Ctrl +>"
+    ],
+    "CorrectAnswer": "Ctrl +]"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to reduce font size in office?",
+    "Options": [
+      "Ctrl + _",
+      "Ctrl + <",
+      "Ctrl + (",
+      "Ctrl + ["
+    ],
+    "CorrectAnswer": "Ctrl + ["
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How much will the font size increase by using the Ctrl +] shortcut key?",
+    "Options": [
+      "Change font",
+      "Increase size",
+      "Increase font size by 1 at a time",
+      "None"
+    ],
+    "CorrectAnswer": "Increase font size by 1 at a time"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Is the correct option to insert header in LibreOffice?",
+    "Options": [
+      "Format - header",
+      "Edit - header",
+      "Insert - header",
+      "View - header"
+    ],
+    "CorrectAnswer": "Insert - header"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the shortcut key to use Heading-1?",
+    "Options": [
+      "Ctrl + 1",
+      "Ctrl + 2",
+      "Ctrl + 3",
+      "Ctrl + 4"
+    ],
+    "CorrectAnswer": "Ctrl + 1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the shortcut key to use heading-2?",
+    "Options": [
+      "Ctrl + 1",
+      "Ctrl + 2",
+      "Ctrl + 3",
+      "Ctrl + 4"
+    ],
+    "CorrectAnswer": "Ctrl + 2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following shortcut keys will be used to install Heading-3 in LibreOffice?",
+    "Options": [
+      "Ctrl + 3",
+      "Alt + 3",
+      "Shift + 3",
+      "none of it"
+    ],
+    "CorrectAnswer": "Ctrl + 3"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to insert a table?",
+    "Options": [
+      "Ctrl + F11",
+      "Alt + Ctrl + F12",
+      "Ctrl + Shift + F12",
+      "Ctrl + F12"
+    ],
+    "CorrectAnswer": "Ctrl + F12"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to insert page break in LibreOffice Writer?",
+    "Options": [
+      "Tab",
+      "Ctrl + Enter",
+      "Ctrl + C",
+      "Shift + A"
+    ],
+    "CorrectAnswer": "Ctrl + Enter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu has the option to add pages in LibreOffice Writer?",
+    "Options": [
+      "file",
+      "edit",
+      "format",
+      "Insert"
+    ],
+    "CorrectAnswer": "Insert"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, which of the following is not an option in the File menu?",
+    "Options": [
+      "egg",
+      "New",
+      "save",
+      "Save Edge"
+    ],
+    "CorrectAnswer": "egg"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to break the line in LibreOffice Writer?",
+    "Options": [
+      "Alt + Enter",
+      "Ctrl + Enter",
+      "Shift + Enter",
+      "None"
+    ],
+    "CorrectAnswer": "Shift + Enter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to break a page?",
+    "Options": [
+      "Ctrl + Enter",
+      "Ctrl + Shift + Enter",
+      "Shift + Enter",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Enter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used in LibreOffice Writer to go to the beginning of the line?",
+    "Options": [
+      "Home",
+      "Alt + Home",
+      "Ctrl + Home",
+      "Shift + Home"
+    ],
+    "CorrectAnswer": "Home"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the file name displayed in LibreOffice?",
+    "Options": [
+      "in the title bar",
+      "in the taskbar",
+      "in the status bar",
+      "in the scroll bar"
+    ],
+    "CorrectAnswer": "in the title bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following menus is used to change the font?",
+    "Options": [
+      "Home",
+      "inshirt",
+      "layout",
+      "design"
+    ],
+    "CorrectAnswer": "Home"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following information can be given in the header?",
+    "Options": [
+      "time",
+      "page number",
+      "Date",
+      "All of the above"
+    ],
+    "CorrectAnswer": "All of the above"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to save as?",
+    "Options": [
+      "F6",
+      "F8",
+      "F10",
+      "F12"
+    ],
+    "CorrectAnswer": "F12"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "From which menu are bullets used in Microsoft Word?",
+    "Options": [
+      "Home",
+      "Insert",
+      "Edit",
+      "Layout"
+    ],
+    "CorrectAnswer": "Home"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the cut, copy and paste command?",
+    "Options": [
+      "Edit menu",
+      "View menu",
+      "File menu",
+      "All of the above"
+    ],
+    "CorrectAnswer": "Edit menu"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which is the default file extension name of LibreOffice?",
+    "Options": [
+      "odf",
+      "odt",
+      "ods",
+      "None"
+    ],
+    "CorrectAnswer": "odt"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the file extension of LibreOffice Writer template?",
+    "Options": [
+      "ott",
+      "oott",
+      "opt",
+      "ooo"
+    ],
+    "CorrectAnswer": "ott"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Ruler has shortcut key in Libreoffice?",
+    "Options": [
+      "Ctrl + R",
+      "Ctrl + Shift + R",
+      "Alt + Shift + C",
+      "Window + L + R"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + R"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is the shortcut key to repeat?",
+    "Options": [
+      "Ctrl + R",
+      "Ctrl + Shift + R",
+      "Ctrl + Shift + Y",
+      "Ctrl + Y"
+    ],
+    "CorrectAnswer": "Ctrl + Y"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option to add comments in LibreOffice?",
+    "Options": [
+      "Format",
+      "Insert",
+      "View",
+      "Style"
+    ],
+    "CorrectAnswer": "Insert"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the new style shortcut key in LibreOffice sector?",
+    "Options": [
+      "Shift + F12",
+      "Ctrl + Shift + F11",
+      "Shift + F11",
+      "Ctrl + F12"
+    ],
+    "CorrectAnswer": "Shift + F11"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Put the following in order - Title bar, Status bar, Standard bar?",
+    "Options": [
+      "Status bar, Title bar, Standard bar",
+      "Standard bar, Status bar, Fitle bar",
+      "Title bar, Status bar, Standard bar",
+      "Title bar, Standard bar, Status bar"
+    ],
+    "CorrectAnswer": "Title bar, Standard bar, Status bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What would be the shortcut key to move to the last of the document?",
+    "Options": [
+      "Alt + End",
+      "Shift + End",
+      "End",
+      "Ctrl + End"
+    ],
+    "CorrectAnswer": "Ctrl + End"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "At the end of a document?",
+    "Options": [
+      "Footer",
+      "Header",
+      "Endnote",
+      "None of the above"
+    ],
+    "CorrectAnswer": "Endnote"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the minimum font size in LibreOffice?",
+    "Options": [
+      "1",
+      "6",
+      "10",
+      "96"
+    ],
+    "CorrectAnswer": "6"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default default size in LibreOffice?",
+    "Options": [
+      "10",
+      "12",
+      "14",
+      "18"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key of a hyperlink in LibreOffice?",
+    "Options": [
+      "Ctrl + L",
+      "Ctrl + K",
+      "Ctrl + C",
+      "Ctrl + J"
+    ],
+    "CorrectAnswer": "Ctrl + K"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for print preview in Libra Office?",
+    "Options": [
+      "Ctrl + Shift + O",
+      "Ctrl + Shift + N",
+      "Alt + Shift + A",
+      "Ctrl + Alt + P"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + O"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to print in LibreOffice?",
+    "Options": [
+      "Ctrl + P",
+      "Shift + P",
+      "Alt + P",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + P"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to print the current page?",
+    "Options": [
+      "Ctrl + P",
+      "Ctrl + Shift + P",
+      "Ctrl + Shift + O",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + P"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What happens with the shortcut Ctrl + Shift + F9?",
+    "Options": [
+      "Unlink",
+      "Link",
+      "Toggle",
+      "Display"
+    ],
+    "CorrectAnswer": "Unlink"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to comment in Libreoffice?",
+    "Options": [
+      "Ctrl + Shift + C",
+      "Ctrl + K + U",
+      "Ctrl + Alt + M",
+      "Ctrl + Alt + C"
+    ],
+    "CorrectAnswer": "Ctrl + Alt + C"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the default file saved in Libreoffice?",
+    "Options": [
+      "Desktop",
+      "Document",
+      "Download",
+      "None of these"
+    ],
+    "CorrectAnswer": "Document"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which bar is located below title bar?",
+    "Options": [
+      "Task bar",
+      "Status bar",
+      "Menu bar",
+      "None"
+    ],
+    "CorrectAnswer": "Menu bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What are the places between the margin and the beginning of a paragraph?",
+    "Options": [
+      "Spacing",
+      "Gutter",
+      "Alignment",
+      "Indentation"
+    ],
+    "CorrectAnswer": "Indentation"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be typed to start MS Word with run command?",
+    "Options": [
+      "Winword",
+      "Winzip",
+      "MSword",
+      "None"
+    ],
+    "CorrectAnswer": "Winword"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no effect of Transition in LibreOffice?",
+    "Options": [
+      "Dissolve",
+      "Fade",
+      "Diagonal",
+      "Fly in"
+    ],
+    "CorrectAnswer": "Fly in"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following Save option is in Microsoft Word?",
+    "Options": [
+      "Save",
+      "Save as",
+      "Save all",
+      "a and b"
+    ],
+    "CorrectAnswer": "a and b"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following types of files are created by word processing?",
+    "Options": [
+      "database file",
+      "storage file",
+      "document file",
+      "None"
+    ],
+    "CorrectAnswer": "document file"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If you have to enter a date, which of the shortcut keys will be used?",
+    "Options": [
+      "Ctrl +",
+      "Ctrl + D",
+      "Ctrl + Shift +",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl +"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How can I save a lot of open files?",
+    "Options": [
+      "Save",
+      "Save As",
+      "Save All",
+      "All"
+    ],
+    "CorrectAnswer": "Save All"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the graphics software in LibreOffice?",
+    "Options": [
+      "Calc",
+      "Impress",
+      "Writer",
+      "Draw"
+    ],
+    "CorrectAnswer": "Draw"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If we select a picture, how many indents or points does it contain?",
+    "Options": [
+      "6",
+      "4",
+      "8",
+      "None"
+    ],
+    "CorrectAnswer": "8"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of these platforms can LibreOffice work on?",
+    "Options": [
+      "Windows",
+      "Linux",
+      "Mac",
+      "All of the above"
+    ],
+    "CorrectAnswer": "All of the above"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following extensions are not related to the libra office?",
+    "Options": [
+      "odt",
+      "ods",
+      "odp",
+      "rtf"
+    ],
+    "CorrectAnswer": "rtf"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to cut in Libreoffice?",
+    "Options": [
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + K",
+      "Shift + X"
+    ],
+    "CorrectAnswer": "Ctrl + X"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is LibreOffice word processing called?",
+    "Options": [
+      "Writer",
+      "Calc",
+      "Text",
+      "Word"
+    ],
+    "CorrectAnswer": "Writer"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the minimum and maximum default font size in the libra office?",
+    "Options": [
+      "9, 96",
+      "6, 69",
+      "7, 72",
+      "11, 96"
+    ],
+    "CorrectAnswer": "6, 69"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to full screen LibreOffice?",
+    "Options": [
+      "Ctrl + Shift + J",
+      "Ctrl + Shift + K",
+      "Shift + j",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + J"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option of Thesaurus in LibreOffice?",
+    "Options": [
+      "Format",
+      "Tools",
+      "View",
+      "None"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How much Heading is done by default in LibreOffice?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "3"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to show formatting marks in LibreOffice?",
+    "Options": [
+      "Ctrl + F5",
+      "Ctrl + F10",
+      "Ctrl + F2",
+      "All of these"
+    ],
+    "CorrectAnswer": "Ctrl + F10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What happens with Ctrl + N in Libreoffice?",
+    "Options": [
+      "New libre office",
+      "New spreadsheet",
+      "New presentation",
+      "New document"
+    ],
+    "CorrectAnswer": "New spreadsheet"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum number of Zoom in LibreOffice?",
+    "Options": [
+      "300",
+      "400",
+      "600",
+      "500"
+    ],
+    "CorrectAnswer": "600"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to paste in LibreOffice?",
+    "Options": [
+      "Ctrl + P",
+      "Ctrl + C",
+      "Ctrl + V",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + V"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu has word count option in LibreOffice?",
+    "Options": [
+      "Tools",
+      "Insert",
+      "Format",
+      "Edit"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is Graphics Software in LibreOffice?",
+    "Options": [
+      "Calc",
+      "Impress",
+      "Writer",
+      "Draw"
+    ],
+    "CorrectAnswer": "Draw"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to get help in Libreoffice?",
+    "Options": [
+      "F2",
+      "F1",
+      "Shift + F1",
+      "None"
+    ],
+    "CorrectAnswer": "F1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the Option of Edit in Libreoffice?",
+    "Options": [
+      "Status Bar",
+      "Title Bar",
+      "Standard Bar",
+      "None of the above"
+    ],
+    "CorrectAnswer": "Standard Bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can the current time be inserted in the header?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice uses a very strong encryption mechanism that makes it almost impossible to retrieve the contents of a document if a password is lost or forgotten",
+    "Options": [
+      "True",
+      "Fasle"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In Libreoffice is Zoom Option to the left?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can Libreoffice be run in Windows, Linux, Mac OS?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "After writing a text once in LibreOffice, after writing the same text again, the rest of the text is written automatically after writing the first word?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice can you write date only in DD / MM / YY?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can operate LibreOffice in all versions of Microsoft?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice is not an application software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice contains many software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice is an application software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Cannot create templates in LibreOffice Writer?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Paragraph has to be double clicked for heading?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Using the cut and copy command, the data is stored in the clipboard?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no Find and Replace option in LibreOffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Foot is at the bottom of the page?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can we use both header and footer on the same page?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Maximum Zoom is 400% percent in Microsoft Word?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice is developed by Microsoft?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Is Ctrl + F the same function in LibreOffice as it is in MS Office?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Libre office falls under the category of computer software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice is connected to a server. In case of any type of problem in the Maine Server, the LibreOffice automatically backup the file from the Maine Server?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no publisher software in Libreoffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the file name written in the title bar?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Undo and Redo commands are there in LibreOffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can the right and left sides be changed simultaneously?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can there be addition and subtraction of decimal numbers in LibreOffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Maximum Zoom is up to 400% in Microsoft Word?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Bing is a LibreOffice product?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can LibreOffice Calc, Writer and Impress be closed through Ctrl + W shortcut key?",
+    "Options": [
+      "True",
+      "Fasle"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice 'menu bar' can be opened with shortcut key?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice is a free open source software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Cannot print a document in LibreOffice without having a print preview?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "F7 key is used to check spelling?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Microsoft Word falls under the category of useful software?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Wrong extension file opens?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can not change the window size in LibreOffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In libra office the date format is 'DDMMYY'?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can 'Quick Access Toolbar' be customized?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can Libreoffice Calc, Writer, Impress, Draw start simultaneously?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the name of the bar which appears at the bottom of LibreOffice and Microsoft Word?",
+    "Options": [
+      "statusbar",
+      "taskbar",
+      "Manubar",
+      "titlebar"
+    ],
+    "CorrectAnswer": "statusbar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to bullet off in LibreOffice Writer?",
+    "Options": [
+      "F12",
+      "Shift + F12",
+      "Ctrl + F12",
+      "None"
+    ],
+    "CorrectAnswer": "Shift + F12"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the word count option in LibreOffice Writer?",
+    "Options": [
+      "table",
+      "Tools",
+      "file",
+      "none of these"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "When creating a table in LibreOffice Writer, how many rows and columns are there by default?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following options appears when a hyperlink is selected in LibreOffice Writer?",
+    "Options": [
+      "Place in document, mail, document, new document",
+      "Place in document, new document",
+      "Internet, mail",
+      "Internet, mail, document, new document"
+    ],
+    "CorrectAnswer": "Internet, mail, document, new document"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is full screen shortcut police in LibreOffice Writer?",
+    "Options": [
+      "Alt + J",
+      "Ctrl + J",
+      "Ctrl + Shift + J",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + J"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum font size in LibreOffice Writer?",
+    "Options": [
+      "800",
+      "800.9",
+      "999.9",
+      "100.9"
+    ],
+    "CorrectAnswer": "999.9"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the 'minimum custom font size' in LibreOffice Writer?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the new style shortcut key in LibreOffice Writer?",
+    "Options": [
+      "Alt + F11",
+      "Shift + F11",
+      "Ctrl + F11",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + F11"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default margin in LibreOffice Writer?",
+    "Options": [
+      "1",
+      "2",
+      "50",
+      "75"
+    ],
+    "CorrectAnswer": "75"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default font size in LibreOffice Writer?",
+    "Options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "CorrectAnswer": "12"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the 'default highlight color' of LibreOffice Writer?",
+    "Options": [
+      "blue",
+      "yellow",
+      "red",
+      "Green"
+    ],
+    "CorrectAnswer": "yellow"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key of Extension manager in Libreoffice Writer?",
+    "Options": [
+      "Ctrl + Alt + E",
+      "Ctrl + Shift + E",
+      "Alt + Shift + F5",
+      "Ctrl + F5"
+    ],
+    "CorrectAnswer": "Ctrl + Alt + E"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option of donate found in libreoffice writer or calc?",
+    "Options": [
+      "Edit",
+      "View",
+      "Help",
+      "None"
+    ],
+    "CorrectAnswer": "Help"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Writer has a default user interface ………",
+    "Options": [
+      "Standard Tool Bar",
+      "formatting tool bar",
+      "side bar",
+      "print bar"
+    ],
+    "CorrectAnswer": "Standard Tool Bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used for Heading 2 in LibreOffice Writer?",
+    "Options": [
+      "Ctrl + 1",
+      "Ctrl + 2",
+      "Ctrl + 3",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + 2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following options will be used to change the printer-related settings in LibreOffice Writer?",
+    "Options": [
+      "printer",
+      "print preview",
+      "Printer setup",
+      "print setup"
+    ],
+    "CorrectAnswer": "Printer setup"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to apply heading in LibreOffice Writer?",
+    "Options": [
+      "Ctrl + 1",
+      "Ctrl + 2",
+      "Ctrl + 3",
+      "All"
+    ],
+    "CorrectAnswer": "All"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the option to comment in Libreoffice Writer?",
+    "Options": [
+      "Tools",
+      "Styles",
+      "Insert",
+      "Format"
+    ],
+    "CorrectAnswer": "Insert"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can I get out of Libreoffice Writer?",
+    "Options": [
+      "Ctrl + W",
+      "Ctrl + Shift + Q",
+      "Ctrl + Shift + W",
+      "Shift + W"
+    ],
+    "CorrectAnswer": "Ctrl + W"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, through which tab can 'chart insert'?",
+    "Options": [
+      "Format",
+      "Insert",
+      "Style",
+      "Tools"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many user interfaces are available in LibreOffice Writer?",
+    "Options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "CorrectAnswer": "five"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to bold a text in LibreOffice Writer?",
+    "Options": [
+      "Ctrl + D",
+      "Ctrl + S",
+      "Ctrl + B",
+      "Ctrl + N"
+    ],
+    "CorrectAnswer": "Ctrl + S"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to centralize text in LibreOffice Writer?",
+    "Options": [
+      "Ctrl + J",
+      "Ctrl + K",
+      "Ctrl + E",
+      "Ctrl + L"
+    ],
+    "CorrectAnswer": "Ctrl + E"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "It does not appear in LibreOffice Writer status bar?",
+    "Options": [
+      "Total characters",
+      "Number of words",
+      "Computer Name",
+      "Current page number"
+    ],
+    "CorrectAnswer": "Computer Name"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where can I access Ctrl + Home in Libreoffice Writer?",
+    "Options": [
+      "top of the page",
+      "at the bottom of the page",
+      "At the beginning of the paragraph",
+      "none of these"
+    ],
+    "CorrectAnswer": "top of the page"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key of the formula bar in LibreOffice Writer?",
+    "Options": [
+      "F2",
+      "Ctrl + F2",
+      "Shift + F2",
+      "Alt + F2"
+    ],
+    "CorrectAnswer": "F2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default view of LibreOffice Writer?",
+    "Options": [
+      "Normal View",
+      "Slide View",
+      "Web View",
+      "None"
+    ],
+    "CorrectAnswer": "Normal View"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu of LibreOffice Writer is the Emphasis option available?",
+    "Options": [
+      "Style",
+      "Tool menu",
+      "Edit menu",
+      "Insert menu"
+    ],
+    "CorrectAnswer": "Style"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Bold, italic, underline Option is found in which menu in LibreOffice Writer?",
+    "Options": [
+      "Edit",
+      "Format",
+      "Tool",
+      "File"
+    ],
+    "CorrectAnswer": "Format"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the file extension name of LibreOffice Writer?",
+    "Options": [
+      "ods",
+      "odt",
+      "odp",
+      "docx"
+    ],
+    "CorrectAnswer": "odt"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default alignment of text in LibreOffice Writer?",
+    "Options": [
+      "Right",
+      "Left",
+      "Both",
+      "None"
+    ],
+    "CorrectAnswer": "Left"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum number of Zoom you can do in LibreOffice Writer?",
+    "Options": [
+      "20",
+      "400",
+      "500",
+      "600"
+    ],
+    "CorrectAnswer": "600"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, what is the line under the text called?",
+    "Options": [
+      "Underline",
+      "Below line",
+      "Bottom line",
+      "Top line"
+    ],
+    "CorrectAnswer": "Underline"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option of endnote and footnote found in LibreOffice Writer?",
+    "Options": [
+      "edit menu",
+      "View menu",
+      "format menu",
+      "Insert menu"
+    ],
+    "CorrectAnswer": "format menu"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Shortcut key is to break the page?",
+    "Options": [
+      "Ctrl + Return",
+      "Ctrl + Enter",
+      "Ctrl + A",
+      "A and B"
+    ],
+    "CorrectAnswer": "A and B"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu of LibreOffice Writer is there an option for 'automatic spell check'?",
+    "Options": [
+      "View",
+      "Tool",
+      "Edit",
+      "File"
+    ],
+    "CorrectAnswer": "Tool"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which strip is present below the title bar in LibreOffice Writer?",
+    "Options": [
+      "Tool Bar",
+      "Status Bar",
+      "Menu Bar",
+      "Task Bar"
+    ],
+    "CorrectAnswer": "Menu Bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "When the reload option is disabled in LibreOffice Writer ..........?",
+    "Options": [
+      "Saved File",
+      "Unsaved File",
+      "Always Desabled",
+      "Web View"
+    ],
+    "CorrectAnswer": "Web View"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following shortcut keys is used to increase the width of the selected column of a table in LibreOffice Writer?",
+    "Options": [
+      "Alt + Right Arrow",
+      "Alt + Ctrl + Right Arrow",
+      "Alt + Ctrl + Left Arrow",
+      "Ctrl + Right Arrow"
+    ],
+    "CorrectAnswer": "Alt + Right Arrow"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used for new style in LibreOffice Writer?",
+    "Options": [
+      "Shift + F11",
+      "Shift + F5",
+      "Ctrl + F",
+      "Ctrl + F5"
+    ],
+    "CorrectAnswer": "Shift + F11"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default font used in LibreOffice Writer?",
+    "Options": [
+      "Liberation Serif",
+      "Liberation Impact",
+      "Times New Roman",
+      "None"
+    ],
+    "CorrectAnswer": "Liberation Serif"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice, shortcut keys are used for duplicate shapes?",
+    "Options": [
+      "Ctrl + F3",
+      "Ctrl + F2",
+      "Shift + F2",
+      "Shift + F3"
+    ],
+    "CorrectAnswer": "Shift + F3"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can the status bar be enabled / disabled in LibreOffice Writer?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Recent document in LibreOffice only means recently opened document?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The table of LibreOffice Writer document cannot be converted into text?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can create or 'refine' hatching pattern in LibreOffice?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Cannot add video to LibreOffice Writer document?",
+    "Options": [
+      "False",
+      "True"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In the Libreoffice Writer, generally the ladscape occurs?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can you save a document created in LibreOffice Writer directly on Google Drive?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, a table can be broken by means of split table option, can we break the row and column in two parts in LibreOffice Caller?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, you can use header and footer on every page?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Writer has 11 total menus?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Writer can have different footer in even and odd pages?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, a manual font can be written 100 ?, because the final font size is 96 by the font size?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In the LibreOffice Writer, if the italic option is used by the Ctrl + I shortcut key on the selected text, can the italic option be removed from this shortcut key?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, 'Arphon' is the last line of the paragraph which appears on the title of the page",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "When in LibreOffice Writer, the file of LibreOffice Calc is inserted, the data appears as an embedded object?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The default language of LibreOffice Writer is English",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, the shortcut key of Thesaurus is Ctrl + F7?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Writer, the shortcut key for 'Clear formatting' is Ctrl + M?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Writer has optical Zoom- 170%?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How is the cell selected in LibreOffice Calc defined?",
+    "Options": [
+      "A Deep Wide Border",
+      "A Dotted Border",
+      "A Blinking Border",
+      "By Italic text"
+    ],
+    "CorrectAnswer": "A Deep Wide Border"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to move from one cell to another in LibreOffice Calc?",
+    "Options": [
+      "Tabs",
+      "Ctrl + Q",
+      "Ctrl + M",
+      "None"
+    ],
+    "CorrectAnswer": "Tabs"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Call, there are some numbers in cell A1, A2, A3, A4. What will be the cell address when transpose them?",
+    "Options": [
+      "A1, B1, C1, D1",
+      "B1, C1, D1, E1",
+      "B1, B2, B3, B4",
+      "A1: B4"
+    ],
+    "CorrectAnswer": "A1, B1, C1, D1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is used to convert a row into a column?",
+    "Options": [
+      "Row to column",
+      "Transpose",
+      "Convert",
+      "Reverse"
+    ],
+    "CorrectAnswer": "Transpose"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How to edit cell in LibreOffice Calc spreadsheet, or what shortcut key will be used to edit the cell?",
+    "Options": [
+      "F1",
+      "F2",
+      "F12",
+      "None"
+    ],
+    "CorrectAnswer": "F2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to edit the current cell?",
+    "Options": [
+      "Ctrl + F4",
+      "F3",
+      "F2",
+      "None"
+    ],
+    "CorrectAnswer": "F2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to close LibreOffice spreadsheet?",
+    "Options": [
+      "Ctrl + Shift + E",
+      "Ctrl + H",
+      "Ctrl + T",
+      "Ctrl + Q"
+    ],
+    "CorrectAnswer": "Ctrl + Q"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following charts is not in the chart menu?",
+    "Options": [
+      "Pie Chart",
+      "Bar Chart",
+      "Line Chart",
+      "Square Chart"
+    ],
+    "CorrectAnswer": "Square Chart"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following charts is used to display a data series?",
+    "Options": [
+      "Column",
+      "Buble",
+      "Pie",
+      "None"
+    ],
+    "CorrectAnswer": "Pie"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many types of charts are available in LibreOffice Calc?",
+    "Options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Calc, is the extension name of the template file?",
+    "Options": [
+      "ods",
+      "Xlsx",
+      "Xlt",
+      "Ots"
+    ],
+    "CorrectAnswer": "Ots"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Average (3,4,5)'?",
+    "Options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "CorrectAnswer": "4"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice, give the value of '= Average (1, 2, 4, 9)'?",
+    "Options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "CorrectAnswer": "4"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is the correct function?",
+    "Options": [
+      "= Average (5,8,9)",
+      "= Average (G2, G5, R4)",
+      "= Average (2 + 3 + 5)",
+      "a and b"
+    ],
+    "CorrectAnswer": "a and b"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Is the correct formula for extracting average in Microsoft Excel?",
+    "Options": [
+      "= Average ()",
+      "= Averg ()",
+      "= Averagee ()",
+      "None"
+    ],
+    "CorrectAnswer": "= Average ()"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In the LibreOffice Calc spreadsheet, what is the font size found in the font size dropdown-menu?",
+    "Options": [
+      "27",
+      "25",
+      "23",
+      "28"
+    ],
+    "CorrectAnswer": "28"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to clear direct format in Libra Office Calc?",
+    "Options": [
+      "Ctrl + V",
+      "Ctrl + Shift + M",
+      "Ctrl + M",
+      "Ctrl + N"
+    ],
+    "CorrectAnswer": "Ctrl + M"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= 256 / min (5,0,8)'?",
+    "Options": [
+      "# div / 0!",
+      "0",
+      "8",
+      "5"
+    ],
+    "CorrectAnswer": "# div / 0!"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following options is used to show the current date?",
+    "Options": [
+      "Today",
+      "Now",
+      "Date",
+      "None"
+    ],
+    "CorrectAnswer": "Now"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What does SUMIF Function do?",
+    "Options": [
+      "Adds up cell values based on a condition",
+      "Adds all numbers in a range of cells",
+      "Returns a subtotal in a list or database",
+      "All of above"
+    ],
+    "CorrectAnswer": "Adds up cell values based on a condition"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= SUM (A1: B2)'? If A1 = 1, A2 = 2, B1 = 3, B4 = 5",
+    "Options": [
+      "3",
+      "5",
+      "6",
+      "10"
+    ],
+    "CorrectAnswer": "6"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= SUM (2 (PRODUCT (3,7))'?",
+    "Options": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "CorrectAnswer": "42"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Select the correct formula from the following-",
+    "Options": [
+      "= Sum (D1: D2)",
+      "= Sum (D1? D2)",
+      "SUM (D1: D2)",
+      "All of the above"
+    ],
+    "CorrectAnswer": "= Sum (D1: D2)"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= SUM (5,2)'?",
+    "Options": [
+      "3",
+      "7",
+      "10",
+      "25"
+    ],
+    "CorrectAnswer": "7"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The correct formula is to add cells B6, B8, B10?",
+    "Options": [
+      "= SUM (B6, B8, B10)",
+      "= SUM (B6: B8: B10)",
+      "= SUM (B6-B8-B10)",
+      "= SUM (B6, B8.B10)"
+    ],
+    "CorrectAnswer": "= SUM (B6, B8, B10)"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Calculates the sum of cells from B10 to B14 and adds the value of B8, then what will be the formula?",
+    "Options": [
+      "= SUM (B12: B14) + B8",
+      "= SUM (B10: B14) + B8",
+      "= SUM (B11: B14) + B8",
+      "None"
+    ],
+    "CorrectAnswer": "= SUM (B10: B14) + B8"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which is the function used in the '= SUM (A1: A2)' formula?",
+    "Options": [
+      "logical",
+      "text",
+      "numerical",
+      "Mathematical"
+    ],
+    "CorrectAnswer": "Mathematical"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following can represent a column in LibreOffice Calc?",
+    "Options": [
+      "1,2,3,4",
+      "A, B, C, D",
+      "A1, B1, C1",
+      "1A, 1B, 1C"
+    ],
+    "CorrectAnswer": "A, B, C, D"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following can represent Row in LibreOffice Calc?",
+    "Options": [
+      "1,2,3,4",
+      "A, B, C, D",
+      "A1, B1, C1",
+      "1A, 1B, 1C"
+    ],
+    "CorrectAnswer": "1,2,3,4"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The maximum width of a column can be?",
+    "Options": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "CorrectAnswer": "100"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The formula in LibreOffice Kalka starts with?",
+    "Options": [
+      "?",
+      "@",
+      "=",
+      "None"
+    ],
+    "CorrectAnswer": "="
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "1 or more worksheets are found in LibreOffice Calc ………",
+    "Options": [
+      "Template",
+      "Workbook",
+      "Worksheet",
+      "cell"
+    ],
+    "CorrectAnswer": "Workbook"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Ceiling (120,22)'?",
+    "Options": [
+      "231",
+      "121",
+      "120",
+      "111"
+    ],
+    "CorrectAnswer": "121"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the Goal Seek option in LibreOffice Calc?",
+    "Options": [
+      "Windows",
+      "Tools",
+      "Data",
+      "Format"
+    ],
+    "CorrectAnswer": "Data"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to go to the front seat in LibreOffice Calc?",
+    "Options": [
+      "Ctrl + A",
+      "Ctrl + S",
+      "Ctrl + Tab",
+      "Ctrl + T"
+    ],
+    "CorrectAnswer": "Ctrl + Tab"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to go to the back seat in LibreOffice Calc?",
+    "Options": [
+      "Ctrl + Tab",
+      "Ctrl + Shift + Tab",
+      "Both",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + Tab"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which command is used to uppercase text written in lower case?",
+    "Options": [
+      "Cycle case",
+      "= Proper (text)",
+      "= Upper (text)",
+      "None"
+    ],
+    "CorrectAnswer": "= Upper (text)"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to go to the back row in LibreOffice Calc?",
+    "Options": [
+      "Ctrl + Tab",
+      "Shift + Tab",
+      "Alt + Tab",
+      "Shift + Enter"
+    ],
+    "CorrectAnswer": "Shift + Enter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "By what other name is the formula bar known in LibreOffice Kalk?",
+    "Options": [
+      "function bar",
+      "Name box",
+      "input line",
+      "none of these"
+    ],
+    "CorrectAnswer": "input line"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which side of the legend appears by default in Bar Chart?",
+    "Options": [
+      "right",
+      "left",
+      "in the middle",
+      "below"
+    ],
+    "CorrectAnswer": "right"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Ctrl + F2 shortcut key is used for?",
+    "Options": [
+      "Function Wizard",
+      "format cell",
+      "print preview",
+      "none of these"
+    ],
+    "CorrectAnswer": "Function Wizard"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu will be required to comment in LibreOffice Calc?",
+    "Options": [
+      "Insert",
+      "View",
+      "Format",
+      "Data"
+    ],
+    "CorrectAnswer": "Insert"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If the cell address changes after copying the formula, then the address is known as ………",
+    "Options": [
+      "Absolute address",
+      "Relative Address",
+      "Mixed Address",
+      "Dynamic address"
+    ],
+    "CorrectAnswer": "Relative Address"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option of Donnet found in LibreOffice Writer or Kalk?",
+    "Options": [
+      "Edit",
+      "View",
+      "Help",
+      "None"
+    ],
+    "CorrectAnswer": "Help"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the number of by default rows and columns in LibreOffice Calc?",
+    "Options": [
+      "1048576, 16384",
+      "1048576, 1024",
+      "65536, 256",
+      "None"
+    ],
+    "CorrectAnswer": "1048576, 1024"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the address of last cell in LibreOffice Calc?",
+    "Options": [
+      "AMJ1024",
+      "AMJ1048576",
+      "XFD1048576",
+      "XFD1024"
+    ],
+    "CorrectAnswer": "AMJ1048576"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the last row and column name in Libreoffice Calc?",
+    "Options": [
+      "1048576, AMJ",
+      "1048776, AMH",
+      "1048556, AME",
+      "1047576, AMJ"
+    ],
+    "CorrectAnswer": "1048576, AMJ"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to save as in LibreOffice spreadsheet?",
+    "Options": [
+      "Shift + Alt + S",
+      "Ctrl + S",
+      "Ctrl + Shift + S",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + S"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In the LibreOffice call, is there a shortcut key to select the entire column?",
+    "Options": [
+      "Ctrl + Space",
+      "Ctrl + Shift + Space",
+      "Shift + Space",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Space"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "To insert columns in LibreOffice call it has to be used?",
+    "Options": [
+      "format",
+      "seat",
+      "Style",
+      "Insert"
+    ],
+    "CorrectAnswer": "seat"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following formula is correct?",
+    "Options": [
+      "Max (A1, A2)",
+      "Max (A1: A2)",
+      "= Max (A1, A2)",
+      "= Max (A1: A2)"
+    ],
+    "CorrectAnswer": "= Max (A1: A2)"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the total number of Row in LibreOffice call?",
+    "Options": [
+      "1048575",
+      "1048576",
+      "1048577",
+      "1048578"
+    ],
+    "CorrectAnswer": "1048576"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Shortcut key to insert cell in Libreoffice Calc?",
+    "Options": [
+      "Ctrl + shift + +",
+      "Ctrl + +",
+      "Alt + +",
+      "Ctrl + -"
+    ],
+    "CorrectAnswer": "Ctrl + +"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Shortcut key 'Ctrl + -' used for?",
+    "Options": [
+      "Delete row",
+      "Delete column",
+      "Delete sheet",
+      "Delete cell"
+    ],
+    "CorrectAnswer": "Delete cell"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Currently you are on a G7 cell in a Libreoffice Calc spreadsheet, which of the following will you be in after pressing the Home key of the keyboard?",
+    "Options": [
+      "A1",
+      "A7",
+      "F7",
+      "G1"
+    ],
+    "CorrectAnswer": "A1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to full screen Libreoffice Calc?",
+    "Options": [
+      "Ctrl + Shift + J",
+      "Ctrl + Shift + G",
+      "Ctrl + Alt + G",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + J"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to go to the bottom ROW in the spreadsheet?",
+    "Options": [
+      "Ctrl + Down Arrow",
+      "Ctrl + Shift + Down Arrow",
+      "Both",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Down Arrow"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the minimum font size in LibreOffice call?",
+    "Options": [
+      "4",
+      "5",
+      "6",
+      "None"
+    ],
+    "CorrectAnswer": "6"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum font size in LibreOffice call?",
+    "Options": [
+      "104",
+      "65",
+      "96",
+      "None"
+    ],
+    "CorrectAnswer": "96"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default size of a font in Libreoffice Calc?",
+    "Options": [
+      "10",
+      "12",
+      "14",
+      "18"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Product (35, -8)'?",
+    "Options": [
+      "-280",
+      "280",
+      "276",
+      "-329"
+    ],
+    "CorrectAnswer": "-280"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Product (2, sum (5,7))'?",
+    "Options": [
+      "14",
+      "24",
+      "17",
+      "None"
+    ],
+    "CorrectAnswer": "24"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which function in Libreoffice Calc only shows Date?",
+    "Options": [
+      "Now ()",
+      "Today ()",
+      "Weekdays ()",
+      "None of the above"
+    ],
+    "CorrectAnswer": "Today ()"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for inserting date in Libreoffice Calc?",
+    "Options": [
+      "Ctrl +",
+      "Ctrl +:",
+      "Shift +",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl +"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many types of 'cell references' are there in LibreOffice Calc?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is made at the place where the column and row cut each other?",
+    "Options": [
+      "Cell",
+      "Formula",
+      "Column",
+      "None"
+    ],
+    "CorrectAnswer": "Cell"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Will this option be used to divide any table into different parts?",
+    "Options": [
+      "Split cell",
+      "Split row",
+      "Split column",
+      "Split table"
+    ],
+    "CorrectAnswer": "Split table"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The shortcut key to access A1 Cell is?",
+    "Options": [
+      "Ctrl + Home",
+      "Shift + Home",
+      "Home",
+      "Ctrl + Page up"
+    ],
+    "CorrectAnswer": "Ctrl + Home"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Non-numeric Libreoffice Calc occurs in which element?",
+    "Options": [
+      "Right",
+      "Left",
+      "Center",
+      "Justified"
+    ],
+    "CorrectAnswer": "Left"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which bar is at the top of LibreOffice Calc?",
+    "Options": [
+      "status bar",
+      "Manubar",
+      "title bar",
+      "format bar"
+    ],
+    "CorrectAnswer": "title bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= ROUND (1762.667, -2)'?",
+    "Options": [
+      "error",
+      "1700",
+      "1762.67",
+      "1800"
+    ],
+    "CorrectAnswer": "1800"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortening type in LibreOffice Calc?",
+    "Options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "CorrectAnswer": "two"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Calc, which key is used along with the control key to create a new line or paragraph inside the cell?",
+    "Options": [
+      "Alt",
+      "Ctrl",
+      "Shift",
+      "Enter"
+    ],
+    "CorrectAnswer": "Enter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to select cells in Libreoffice Calc?",
+    "Options": [
+      "Ctrl + 1",
+      "Ctrl + Shift + 1",
+      "Ctrl + A",
+      "Shift + D"
+    ],
+    "CorrectAnswer": "Ctrl + A"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which is the easy way to select a column?",
+    "Options": [
+      "Ctrl + A shortcut key",
+      "Double clicking on any cell in the column",
+      "Selecting by dragging from the topmost cell of the column to the bottom",
+      "Clicking on the column heading and selecting"
+    ],
+    "CorrectAnswer": "Selecting by dragging from the topmost cell of the column to the bottom"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What does this ###### display in the cell?",
+    "Options": [
+      "The width of the cell is insufficient from the performance of the material",
+      "The formula is incorrect",
+      "data is not valid",
+      "none"
+    ],
+    "CorrectAnswer": "The width of the cell is insufficient from the performance of the material"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key will be used to open the dialog box that formats the cell in LibreOffice Calc?",
+    "Options": [
+      "Alt + 1",
+      "Ctrl + 1",
+      "Alt + Shift + 1",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + 1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many seats are there by default in the work book of LibreOffice Calc?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the number of seats by default in LibreOffice 6.0 Calc?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The formula that will be multiplied by the value of B2 years after adding the value of cell C2 with the value of D4?",
+    "Options": [
+      "(D4 + C2) * B2",
+      "D4 + C2 * B2",
+      "= (D4 + C2) * B2",
+      "= [(B2 * (D4 + C2)]]"
+    ],
+    "CorrectAnswer": "= (D4 + C2) * B2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum cell height in Libreoffice calc?",
+    "Options": [
+      "3.37 Inches",
+      "39 Inches",
+      "39.37 Inches",
+      "None"
+    ],
+    "CorrectAnswer": "39.37 Inches"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default width of the column in the libre office column?",
+    "Options": [
+      "18 inch",
+      "89 inch",
+      "1.28 inch",
+      "1.05 inch"
+    ],
+    "CorrectAnswer": "89 inch"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Floor (15257, -5)'?",
+    "Options": [
+      "16000",
+      "15000",
+      "Error",
+      "16257"
+    ],
+    "CorrectAnswer": "Error"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There are shortcut keys to cut in Libreoffice Calc?",
+    "Options": [
+      "Shift + X",
+      "Ctrl + X",
+      "Ctrl + Alt + X",
+      "Ctrl +0"
+    ],
+    "CorrectAnswer": "Ctrl + X"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many worksheets are there in LibreOffice Calc?",
+    "Options": [
+      "32000",
+      "48000",
+      "60000",
+      "no limit"
+    ],
+    "CorrectAnswer": "32000"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Calc has shortcut keys to add a1 + a2?",
+    "Options": [
+      "= A1 + A2",
+      "= Add (a1 + a2)",
+      "= Max (a1 + a2)",
+      "None"
+    ],
+    "CorrectAnswer": "= A1 + A2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which Zoom cannot be done in LibreOffice Calc?",
+    "Options": [
+      "100%",
+      "300%",
+      "400%",
+      "500%"
+    ],
+    "CorrectAnswer": "500%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following zoom libre office is of Kalk?",
+    "Options": [
+      "20% to 400%",
+      "20% to 600%",
+      "10% to 500%",
+      "5% to 3000%"
+    ],
+    "CorrectAnswer": "20% to 400%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum zoom in LibreOffice Calc?",
+    "Options": [
+      "400%",
+      "500%",
+      "600%",
+      "700%"
+    ],
+    "CorrectAnswer": "400%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Maximum value in A1 to A4?",
+    "Options": [
+      "= Max (A1; A4)",
+      "= Max (A1: A4)",
+      "= Max (A1, A4)",
+      "None"
+    ],
+    "CorrectAnswer": "= Max (A1: A4)"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is not a financial function?",
+    "Options": [
+      "FV ()",
+      "SUM ()",
+      "NPV ()",
+      "PMT ()"
+    ],
+    "CorrectAnswer": "SUM ()"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Min (5,2,4) / Count (a, b)'?",
+    "Options": [
+      "1",
+      "12",
+      "11",
+      "#div!"
+    ],
+    "CorrectAnswer": "#div!"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "M.S. What is the maximum number of Zoom you can do in Excel?",
+    "Options": [
+      "400",
+      "500",
+      "600",
+      "3000"
+    ],
+    "CorrectAnswer": "400"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the alignment of numbers in Libre Office Calc?",
+    "Options": [
+      "Right",
+      "Left",
+      "Center",
+      "All"
+    ],
+    "CorrectAnswer": "Right"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What cannot be done with the formula in Libreoffice Calc?",
+    "Options": [
+      "Numeric Add",
+      "Circulr Refrence",
+      "A and B",
+      "Only Text"
+    ],
+    "CorrectAnswer": "A and B"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= QUOITENT (5,2)'?",
+    "Options": [
+      "2",
+      "5",
+      "7",
+      "10"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the page orientation of LibreOffice Calc?",
+    "Options": [
+      "Horizontal",
+      "landscape",
+      "Portrait",
+      "none of the above"
+    ],
+    "CorrectAnswer": "Portrait"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "From which menu is the text color changed in LibreOffice Calc?",
+    "Options": [
+      "edit",
+      "formatting",
+      "Style",
+      "view"
+    ],
+    "CorrectAnswer": "formatting"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to increase the width of columns in LibreOffice Calc?",
+    "Options": [
+      "Alt + Left Arrow",
+      "Alt + Right Arrow",
+      "Both",
+      "None"
+    ],
+    "CorrectAnswer": "Alt + Right Arrow"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default font name of LibreOffice Calc?",
+    "Options": [
+      "Times New Roman",
+      "Liberation Sans",
+      "Liberation Serif",
+      "Calibri"
+    ],
+    "CorrectAnswer": "Liberation Sans"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If we use the function '= COUNT (' A ',' B ',' C ', 1,2)' what will be the result?",
+    "Options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "CorrectAnswer": "2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is Libre office Calc file extension name?",
+    "Options": [
+      "odt",
+      "ods",
+      "odb",
+      "odm"
+    ],
+    "CorrectAnswer": "ods"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Identify the correct formula from the following?",
+    "Options": [
+      "= 5 (2 * (6/2)",
+      "= 5 (2 * 6/2))",
+      "5 (2 * (6/2)",
+      "= 5 (2 * [6/2]"
+    ],
+    "CorrectAnswer": "= 5 (2 * 6/2))"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Quotient (509.8,7)'?",
+    "Options": [
+      "72",
+      "73",
+      "77",
+      "80"
+    ],
+    "CorrectAnswer": "72"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the value of '= Power (5,2)'?",
+    "Options": [
+      "25",
+      "125",
+      "4",
+      "2"
+    ],
+    "CorrectAnswer": "25"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu is used for Wizard in LibreOffice Calc?",
+    "Options": [
+      "File",
+      "Insert",
+      "Edit",
+      "None"
+    ],
+    "CorrectAnswer": "File"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which menu will be used to image Libreoffice in Kalk?",
+    "Options": [
+      "File",
+      "Insert",
+      "View",
+      "Table"
+    ],
+    "CorrectAnswer": "Insert"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Clicking on the column name in LibreOffice Call is selected in the entire column",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can Ctrl + W close Excel's workbook?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Columns in Libreoffice Calc can have different widths?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Count function (= COUNT ()) of LibreOffice Calc contains both word and number count?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can Libreoffice increase the width of a single selected row in Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can unlimited rows be added to LibreOffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can a chart be inserted in Libreoffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can a cell be edited when the Libreoffice Calc window is full screen?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can 2 workbooks have the same name in a spreadsheet?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Calc, entire sheet can be selected at once?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can we hide Row in LibreOffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Ctrl + Shift + Arrow UP shortcut key is used to select the column from the current cell to the first cell?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Are Row and Column the same?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no option of mail merge in spreadsheet?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can I put a password on a file saved on a Libreoffice spreadsheet?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Calc, the + is used before the formula?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Cannot add Header and Footer in Libreoffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can the column in Libreoffice Calc be reduced or enlarged?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Libreoffice Calc does not allow to open more than one Document?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The shortcut key to add a comment in LibreOffice Calc is Ctrl + Alt + C?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "By default grid line is printed in LibreOffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The cells of a single column of LibreOffice Calc Spreadsheet can have different widths?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Calc, the maximum zoom is up to 100 percent",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can the chart added to LibreOffice Calc be seen in 3D?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Page margin cannot be set while printing the LibreOffice Call Spreadsheet?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If the spreadsheet is hidden in the program then it remains in it?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can you view the print preview in LibreOffice Calc by zooming in?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can I view recent open document in LibreOffice Calc?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can you put formula in any cell using F2 key in LibreOffice call?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum number of views you can add to a slide?",
+    "Options": [
+      "3",
+      "2",
+      "5",
+      "10"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the file extension of LibreOffice Impress?",
+    "Options": [
+      "ott",
+      "odt",
+      "ods",
+      "odp"
+    ],
+    "CorrectAnswer": "odp"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "It is used to determine the timing on a slide in a presentation?",
+    "Options": [
+      "rehearsal",
+      "slide timer",
+      "Slide Timing Tool",
+      "slide tool"
+    ],
+    "CorrectAnswer": "rehearsal"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many types of Libreoffice Impress charts can be inserted?",
+    "Options": [
+      "12",
+      "14",
+      "11",
+      "10"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is slide transition?",
+    "Options": [
+      "Over head",
+      "letter",
+      "A special effect used to show a slideshow",
+      "a type of slide"
+    ],
+    "CorrectAnswer": "A special effect used to show a slideshow"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What type of program is Libre office impress?",
+    "Options": [
+      "word processing",
+      "presentation",
+      "spreadsheet",
+      "none of these"
+    ],
+    "CorrectAnswer": "presentation"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "By what name do you know the first slide in the presentation?",
+    "Options": [
+      "Home Slide",
+      "Main Slide",
+      "Title Slide",
+      "None"
+    ],
+    "CorrectAnswer": "Title Slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, maximum Zoom is upto ……… per cent?",
+    "Options": [
+      "300",
+      "500",
+      "600",
+      "none"
+    ],
+    "CorrectAnswer": "none"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum Zoom in LibreOffice Impress?",
+    "Options": [
+      "5%",
+      "100%",
+      "500%",
+      "3000%"
+    ],
+    "CorrectAnswer": "3000%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where does the Zoom option appear in LibreOffice Impress?",
+    "Options": [
+      "Title bar",
+      "Menu bar",
+      "Status bar",
+      "Task bar"
+    ],
+    "CorrectAnswer": "Status bar"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to print a presentation slide?",
+    "Options": [
+      "Ctrl + P",
+      "Ctrl + Shift + P",
+      "Ctrl + O",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + P"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for print preview in Presentation?",
+    "Options": [
+      "Ctrl + Shift + F12",
+      "Ctrl + Shift + P",
+      "Ctrl + P",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + F12"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default title name in LibreOffice Impress?",
+    "Options": [
+      "Untitle",
+      "Untitled1",
+      "Document1",
+      "Doc1"
+    ],
+    "CorrectAnswer": "Untitled1"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Where is the option of slide transition present?",
+    "Options": [
+      "Slide",
+      "View",
+      "A and B",
+      "Insert"
+    ],
+    "CorrectAnswer": "A and B"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many menus are there in LibreOffice Impress?",
+    "Options": [
+      "10",
+      "20",
+      "30",
+      "15"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the minimum zoom size of Libre Office Impress?",
+    "Options": [
+      "10%",
+      "5%",
+      "20%",
+      "15%"
+    ],
+    "CorrectAnswer": "5%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The shortcut key to exit presentation is?",
+    "Options": [
+      "Esc",
+      "Del",
+      "Alt",
+      "None"
+    ],
+    "CorrectAnswer": "Esc"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Shortcut key is to be taken out of Presentation?",
+    "Options": [
+      "Ctrl + A",
+      "Esc",
+      "Left Arrow",
+      "None"
+    ],
+    "CorrectAnswer": "Esc"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, if the shortcut key of text ink is Ctrl +], how much Zoom is the text once pressed?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "CorrectAnswer": "4"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no effect of Transition in Line Office?",
+    "Options": [
+      "Dissolve",
+      "Fade",
+      "Diagonal",
+      "Fly in"
+    ],
+    "CorrectAnswer": "Fly in"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Ctrl + E command is used for ........... in PowerPoint?",
+    "Options": [
+      "Left Align",
+      "Right Align",
+      "Center Align",
+      "None"
+    ],
+    "CorrectAnswer": "Center Align"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Using which option do all the slides appear simultaneously?",
+    "Options": [
+      "Handouts",
+      "Print preview",
+      "Slide shorter",
+      "none of these"
+    ],
+    "CorrectAnswer": "Slide shorter"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "This shortcut key is used to add new slides in LibreOffice Impress?",
+    "Options": [
+      "Ctrl + M",
+      "Ctrl + N",
+      "Ctrl + T",
+      "Ctrl + S"
+    ],
+    "CorrectAnswer": "Ctrl + M"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the power point known in the libra office?",
+    "Options": [
+      "Writer",
+      "draw",
+      "Kalk",
+      "Impress"
+    ],
+    "CorrectAnswer": "Impress"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used to go to the first slide?",
+    "Options": [
+      "Home",
+      "Ctrl + Home",
+      "Shift + Home",
+      "a and b"
+    ],
+    "CorrectAnswer": "a and b"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which option will be used to repeat the slide show continuously?",
+    "Options": [
+      "Repeat",
+      "Loop",
+      "Again",
+      "None"
+    ],
+    "CorrectAnswer": "Loop"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to navigate in LibreOffice Impress?",
+    "Options": [
+      "Ctrl + Shift + F5",
+      "Ctrl + F5",
+      "Alt + F5",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Shift + F5"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following will you use to organize or shorten a slide?",
+    "Options": [
+      "slide sorter view",
+      "slide pan",
+      "both of the above",
+      "none of these"
+    ],
+    "CorrectAnswer": "both of the above"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which option will be used to remove slide transition?",
+    "Options": [
+      "Split transition",
+      "None transition",
+      "Wipe transition",
+      "Push"
+    ],
+    "CorrectAnswer": "None transition"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "………… is a slide used as a starting point for other slides?",
+    "Options": [
+      "template",
+      "file",
+      "First slide",
+      "Master Slide"
+    ],
+    "CorrectAnswer": "Master Slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following software are made presentations in LibreOffice?",
+    "Options": [
+      "Libre Office Writer",
+      "LibreOffice Calc",
+      "LibreOffice Impress",
+      "none of it"
+    ],
+    "CorrectAnswer": "LibreOffice Impress"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which key will be used to know on the previous slide in LibreOffice Impress?",
+    "Options": [
+      "Enter",
+      "End",
+      "Page up",
+      "Page down"
+    ],
+    "CorrectAnswer": "Page up"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following alinement is not in LibreOffice Impress?",
+    "Options": [
+      "Right",
+      "Left",
+      "Center",
+      "Justify"
+    ],
+    "CorrectAnswer": "Justify"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the default page orientation in LibreOffice Impress?",
+    "Options": [
+      "Horizontal",
+      "vertical",
+      "landscaped",
+      "Portrait"
+    ],
+    "CorrectAnswer": "landscaped"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key to perform a slide show?",
+    "Options": [
+      "F3",
+      "F4",
+      "Shift + F4",
+      "F5"
+    ],
+    "CorrectAnswer": "F5"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How many types of charts are there in LibreOffice Impress?",
+    "Options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "CorrectAnswer": "10"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which view of LibreOffice Impress contains only text?",
+    "Options": [
+      "outline view",
+      "slide sorter view",
+      "Notes view",
+      "Normal view"
+    ],
+    "CorrectAnswer": "outline view"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which should you use to view all the slides of LibreOffice Impress equally?",
+    "Options": [
+      "Libreoffice impress design templet",
+      "the slide layout option",
+      "add slide option",
+      "outline view"
+    ],
+    "CorrectAnswer": "Libreoffice impress design templet"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How does the screen appear when you open LibreOffice Impress?",
+    "Options": [
+      "landscape",
+      "Portrait",
+      "both",
+      "none of these"
+    ],
+    "CorrectAnswer": "landscape"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum number of hand outs in a page?",
+    "Options": [
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "CorrectAnswer": "9"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the insert slide option available?",
+    "Options": [
+      "View",
+      "Edit",
+      "Insert",
+      "Slide"
+    ],
+    "CorrectAnswer": "Slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "How can we go directly to the menu while the slide is running?",
+    "Options": [
+      "by mouse click",
+      "by right click on the slide",
+      "By clicking on the ribbon",
+      "none of these"
+    ],
+    "CorrectAnswer": "by right click on the slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following is not an option of edit menu of LibreOffice Impress?",
+    "Options": [
+      "cut",
+      "copy",
+      "duplicate",
+      "page setup"
+    ],
+    "CorrectAnswer": "page setup"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can an action button be added to a slide, ......... by the action button command of the menu?",
+    "Options": [
+      "Slide show menu",
+      "Insert Menu",
+      "View Menu",
+      "none"
+    ],
+    "CorrectAnswer": "none"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What will be the shortcut key to move to the next slide?",
+    "Options": [
+      "Ctrl + Page Down",
+      "Ctrl + Page Up",
+      "Ctrl + Home",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Page Down"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the maximum size of font in LibreOffice Impress?",
+    "Options": [
+      "20",
+      "400",
+      "100",
+      "96"
+    ],
+    "CorrectAnswer": "96"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the minimum font size in LibreOffice Impress?",
+    "Options": [
+      "2",
+      "40",
+      "10",
+      "6"
+    ],
+    "CorrectAnswer": "6"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "To create a text box in a slide ……?",
+    "Options": [
+      "Insert> Table> Textbox",
+      "Insert> Textbox",
+      "Slide> Textbox",
+      "None"
+    ],
+    "CorrectAnswer": "Insert> Textbox"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following sound files can be added to LibreOffice Impress?",
+    "Options": [
+      "Wav",
+      "Dat",
+      "drv",
+      "Log"
+    ],
+    "CorrectAnswer": "Wav"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Impress Presentation has a default template?",
+    "Options": [
+      "Title and contact",
+      "Content only",
+      "Image only",
+      "Title only"
+    ],
+    "CorrectAnswer": "Title and contact"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the macros command used in LibreOffice Impress?",
+    "Options": [
+      "Insert menu",
+      "Slide menu",
+      "Tools menu",
+      "View menu"
+    ],
+    "CorrectAnswer": "Tools menu"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Defined by Master Hand-Out?",
+    "Options": [
+      "Layout of slide",
+      "Layout of handout",
+      "Slide transition",
+      "Slide formatting"
+    ],
+    "CorrectAnswer": "Layout of handout"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which of the following view is not in LibreOffice Impress?",
+    "Options": [
+      "slide show view",
+      "slide sorter view",
+      "Sorter view",
+      "None"
+    ],
+    "CorrectAnswer": "Sorter view"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What is the shortcut key for a duplicate slide?",
+    "Options": [
+      "Ctrl + Shift + D",
+      "Ctrl + D",
+      "Ctrl + S",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + D"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "From which of the following, time can be set for each object?",
+    "Options": [
+      "Slide Show - Slide Transition",
+      "View - animation",
+      "Format - Animation",
+      "Slideshow - Custom Transition"
+    ],
+    "CorrectAnswer": "Slide Show - Slide Transition"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the option of Master Slide found in LibreOffice Impress?",
+    "Options": [
+      "Slide Show",
+      "Slide",
+      "Format",
+      "View"
+    ],
+    "CorrectAnswer": "Slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Impress has an optimum zoom ........ percentage?",
+    "Options": [
+      "75%",
+      "95%",
+      "100%",
+      "200%"
+    ],
+    "CorrectAnswer": "75%"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress Presentation is the default template?",
+    "Options": [
+      "Image Only",
+      "Content Only",
+      "Title Only",
+      "Title and Content"
+    ],
+    "CorrectAnswer": "Title and Content"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "With which menu is the slide sorter done in LibreOffice Impress?",
+    "Options": [
+      "View",
+      "Insert",
+      "Slide show",
+      "Format"
+    ],
+    "CorrectAnswer": "View"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Any presentation in LibreOffice Impress can be exported in the following Format?",
+    "Options": [
+      "PDF",
+      "BMP",
+      "GIF",
+      "All"
+    ],
+    "CorrectAnswer": "All"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which file format is not added to LibreOffice Impress?",
+    "Options": [
+      "JPEG",
+      "HTML",
+      "GIF",
+      "WAV"
+    ],
+    "CorrectAnswer": "HTML"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the Master Slide Function in LibreOffice Impress?",
+    "Options": [
+      "Slide Show",
+      "Slide",
+      "Tools",
+      "None"
+    ],
+    "CorrectAnswer": "Slide"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which shortcut key is used for Past Unformatted Text in LibreOffice Impress?",
+    "Options": [
+      "Ctrl + Shift + v",
+      "Ctrl + Alt + Shift + v",
+      "Ctrl + Alt + v",
+      "None"
+    ],
+    "CorrectAnswer": "Ctrl + Alt + Shift + v"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "What are the shortcut keys used to close any slide in LibreOffice Impress?",
+    "Options": [
+      "Ctrl + N",
+      "Ctrl + M",
+      "Ctrl + W",
+      "Ctrl + P"
+    ],
+    "CorrectAnswer": "Ctrl + W"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In which menu is the Macros command found in LibreOffice Impress?",
+    "Options": [
+      "Insert",
+      "slide",
+      "Tools",
+      "None"
+    ],
+    "CorrectAnswer": "Tools"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which alignment does not happen in LibreOffice Impress?",
+    "Options": [
+      "Central Alignment",
+      "Left Alignment",
+      "Right Alignment",
+      "Justification"
+    ],
+    "CorrectAnswer": "Justification"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Which Shortcut Key is used for the Text Box in LibreOffice Impress?",
+    "Options": [
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "CorrectAnswer": "F2"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "From Ctrl + Shift + Tab go to the previous slide?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, the maximum zoom is 300%",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, the maximum zoom is 3000%",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "We cannot see a hidden slide, only can read its name?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The beginning of each slide in Libreoffice is called Master Slide?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Impress is a part of Linux operating system?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "The file extension name of LibreOffice Impress is .ods?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress is the number of slides under the slide?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress is there an option to save and open in the office button?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "There is no option of mail merge in LibreOffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, delete key is used to delete a slide?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can slide pan be removed?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "When you add a new slide, it inserts according to its previous slide layout?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, two presentations are open and the first presentation is in the works, then the second file is also saved after saving?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Cannot rename slides in LibreOffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, is the presentation design regulator formatting and layout slide called a placeholder?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can photo album be made in LibreOffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In LibreOffice Impress, the shortcut key to find is Ctrl + F?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "LibreOffice Impress acts like an Excel program?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can a table be added to LibreOffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can Libreoffice Impress create a photo album from a set of images, usually with one photo per slide?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Is the presentation program included in Libreoffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "If you add a graphic to a Master Slide in Libreoffice Impress will it appear on every slide in your presentation?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "True"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "Can not Custom Page Styles be made in LibreOffice Impress?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
+  },
+  {
+    "Chapter": "LibreOffice",
+    "Question": "In a presentation in LibreOffice Impress, only one Master Slice is found?",
+    "Options": [
+      "True",
+      "False"
+    ],
+    "CorrectAnswer": "False"
   }
 ]
